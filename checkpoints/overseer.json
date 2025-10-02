@@ -1,0 +1,266 @@
+{
+  "agent": "overseer",
+  "timestamp": "2025-10-02T00:00:00Z",
+  "phase": "scope_definition",
+  "deliverable": {
+    "book_concept": {
+      "title": "Agent Book Factory: A Vibe Coder's Guide to Building Autonomous AI Systems",
+      "genre": "Technical Education / AI Systems / Build-Along Guide",
+      "audience": "Vibe Coders - non-traditional programmers who collaborate with AI, understand concepts over syntax, think in systems and workflows, and want to build not just use tools",
+      "tone": "Conversational, permission-giving, confidence-building. Second person active voice. Metaphor-rich with examples before abstractions. No gatekeeping language. Progressive complexity that empowers readers.",
+      "unique_attributes": {
+        "meta_nature": "A book about building a book-writing agent system, self-aware and meta-recursive",
+        "build_along_approach": "Progressive system construction with working prototype by chapter 6",
+        "chapter_structure": "The Vibe → The Pattern → The Build (conceptual → structural → practical)",
+        "vibe_coder_pedagogy": "Analogies before technical explanations, define jargon immediately, no assumed programming knowledge"
+      }
+    },
+    "objectives": [
+      "Deliver a complete 12-chapter manuscript (900 words per chapter, ~10,800 words total) that builds a working Agent Book Factory system progressively",
+      "Achieve 90%+ reader confidence in AI development capabilities and 80%+ build-along completion rate",
+      "Maintain strict quality thresholds: Coherence 85%, Character 80%, Pacing 85%, Theme 90%, Originality 75%, Overall 82%",
+      "Ensure every chapter includes practical BUILD elements that compound into a fully functional system by chapter 10",
+      "Create a meta-book that serves both as educational content AND as exemplar of the system it teaches readers to build"
+    ],
+    "constraints": [
+      "STRICT: 12 chapters exactly, 900 words per chapter (±50 words tolerance)",
+      "MANDATORY: Every chapter must include practical BUILD component that readers can implement",
+      "PEDAGOGICAL: Zero assumed programming knowledge - define all jargon immediately, use analogies before technical explanations",
+      "STRUCTURAL: Follow The Vibe → The Pattern → The Build structure in every chapter",
+      "TONAL: No gatekeeping, intimidating, or exclusionary language at any point",
+      "PROGRESSIVE: Working system prototype must be achievable by chapter 6, full system by chapter 10",
+      "META-AWARENESS: Acknowledge the meta-recursive nature of the project appropriately without being too clever",
+      "PARAGRAPH LENGTH: Maximum 2-4 sentences per paragraph for accessibility",
+      "VOICE: Second person ('you'), active voice throughout"
+    ],
+    "stakeholders": [
+      {
+        "role": "Vibe Coder Reader",
+        "needs": "Confidence, clarity, permission to build with AI. Practical skills that compound into working system. No feeling of being 'not technical enough.' Empowerment over intimidation.",
+        "success_criteria": "90%+ feel capable, 80%+ complete build-along, 70%+ finish entire book, 2x confidence gain"
+      },
+      {
+        "role": "Author/Instructor",
+        "needs": "Content that accurately represents the Agent Book Factory system while being accessible to non-technical audience. Meta-book quality that demonstrates the system's capabilities.",
+        "success_criteria": "Technical accuracy, pedagogical effectiveness, quality thresholds met, meta-recursive integrity maintained"
+      },
+      {
+        "role": "AI Development Community",
+        "needs": "Novel approach to AI agent orchestration. Practical patterns they can adapt. Demonstration of multi-agent collaboration.",
+        "success_criteria": "Technically sound architecture, reusable patterns, clear orchestration principles"
+      },
+      {
+        "role": "Future System Users",
+        "needs": "Clear documentation and understanding of how Agent Book Factory works so they can use or extend it.",
+        "success_criteria": "Complete system understanding, extensibility patterns clear, operational examples provided"
+      }
+    ],
+    "risks": [
+      {
+        "risk": "Meta-recursion becoming too clever or self-indulgent, alienating readers who want practical guidance",
+        "mitigation": "Keep meta-acknowledgments brief and purposeful. Focus 80%+ of content on practical building. Use meta-nature to illuminate concepts, not obscure them."
+      },
+      {
+        "risk": "Complexity creep - technical explanations becoming too advanced for vibe coder audience",
+        "mitigation": "Enforce 'analogy first' rule. Every technical concept must have accessible metaphor. Test against constraint: 'Would this intimidate someone with zero programming experience?' QA agent must flag gatekeeping language."
+      },
+      {
+        "risk": "Build-along elements becoming disconnected or non-functional as system evolves",
+        "mitigation": "Planner must create detailed dependency map showing how each chapter's BUILD component connects to next. Chapters 1-6 must produce working prototype that can be tested. Chapter 10 must integrate all components."
+      },
+      {
+        "risk": "Quality thresholds (especially 90% Theme, 85% Coherence) difficult to maintain across 12 chapters with different BUILD focuses",
+        "mitigation": "Strong thematic thread: 'Building with AI as collaborative partner.' Each chapter reinforces this theme while introducing new technical layer. Coherence maintained through progressive BUILD narrative - each chapter solves next logical problem."
+      },
+      {
+        "risk": "Chapter length constraint (900 words) too restrictive for complex BUILD sections",
+        "mitigation": "Allow ±50 word tolerance per chapter (850-950 words). Enforce economy of language. Use 'The Pattern' section to explain structure efficiently. BUILD section can reference previous chapters to avoid repetition."
+      },
+      {
+        "risk": "Readers may abandon build-along if early chapters don't show tangible value",
+        "mitigation": "Chapter 1 must produce visible, working output (simple agent config that does something). Each chapter 2-6 adds clear capability. By chapter 6, reader has system that could produce real (if simple) content."
+      }
+    ],
+    "required_artifacts": [
+      "Complete 12-chapter manuscript (10,800 words total)",
+      "Table of contents with chapter titles and learning objectives",
+      "Build-along component specifications for each chapter",
+      "Progressive system architecture diagram showing chapter 1→6→10→12 evolution",
+      "Quality assurance reports for each chapter (coherence, character, pacing, theme, originality scores)",
+      "Meta-recursive integrity check: does the book demonstrate the system it teaches?",
+      "Glossary of terms (for vibe coders - jargon defined accessibly)",
+      "Success metrics tracking: confidence-building moments, practical wins, empowerment vs intimidation ratio"
+    ],
+    "json_contract": {
+      "target_chapters": 12,
+      "words_per_chapter": 900,
+      "word_tolerance": 50,
+      "total_word_target": 10800,
+      "house_style": "Conversational and permission-giving. Second person ('you'), active voice. Paragraphs: 2-4 sentences maximum. Metaphor-rich - examples before abstractions. Define all jargon immediately. No gatekeeping language. Confidence-building tone throughout. The Vibe → The Pattern → The Build structure per chapter.",
+      "special_requirements": {
+        "chapter_structure": {
+          "the_vibe": "Opening conceptual/emotional frame - why this matters, what it feels like",
+          "the_pattern": "Structural explanation - how it works, what the system looks like",
+          "the_build": "Practical implementation - specific steps reader takes to build this component"
+        },
+        "pedagogical_rules": [
+          "Analogy before technical explanation (always)",
+          "Define jargon immediately in accessible terms",
+          "Zero assumed programming knowledge",
+          "Every chapter must include practical BUILD element",
+          "Build components must connect and compound across chapters",
+          "Working prototype achievable by chapter 6",
+          "Complete system functional by chapter 10"
+        ],
+        "forbidden_elements": [
+          "Gatekeeping language ('obviously', 'simply', 'just', 'trivial')",
+          "Intimidating technical jargon without definition",
+          "Assumptions about prior coding knowledge",
+          "Paragraphs longer than 4 sentences",
+          "Excessive meta-recursion that obscures practical guidance",
+          "Build steps that don't connect to previous chapters"
+        ],
+        "required_elements_per_chapter": [
+          "The Vibe statement (conceptual/emotional opening)",
+          "Working analogy or metaphor",
+          "Clear pattern/structure explanation",
+          "Practical BUILD component with specific steps",
+          "Connection to previous chapter's work",
+          "Setup for next chapter's challenge"
+        ]
+      },
+      "quality_thresholds": {
+        "coherence": 85,
+        "character": 80,
+        "pacing": 85,
+        "theme": 90,
+        "originality": 75,
+        "overall_minimum": 82,
+        "explanation": {
+          "coherence": "Narrative flow, logical progression, chapter-to-chapter connectivity, build-along coherence",
+          "character": "Voice consistency, reader relationship, confidence-building tone, vibe coder empowerment",
+          "pacing": "Rhythm of Vibe→Pattern→Build, complexity progression, learning curve management",
+          "theme": "Meta-recursive integrity, 'building with AI' theme, empowerment over gatekeeping",
+          "originality": "Fresh analogies, novel teaching approaches, unique vibe coder perspective"
+        }
+      },
+      "chapter_specifications": [
+        {
+          "chapter_number": 1,
+          "title": "The New Hello World",
+          "build_component": "Simple agent configuration file",
+          "learning_objective": "Create first working agent that does something visible",
+          "complexity_level": "foundational",
+          "dependencies": []
+        },
+        {
+          "chapter_number": 2,
+          "title": "Understanding Agents",
+          "build_component": "Summarizer agent",
+          "learning_objective": "Build specialized agent with specific role and capabilities",
+          "complexity_level": "basic",
+          "dependencies": ["chapter_1_config"]
+        },
+        {
+          "chapter_number": 3,
+          "title": "The Orchestration Mindset",
+          "build_component": "3-agent workflow design",
+          "learning_objective": "Design multi-agent collaboration and understand orchestration",
+          "complexity_level": "intermediate",
+          "dependencies": ["chapter_2_agent_understanding"]
+        },
+        {
+          "chapter_number": 4,
+          "title": "The Book Factory Architecture",
+          "build_component": "Agent flow diagram",
+          "learning_objective": "Map complete system architecture and agent relationships",
+          "complexity_level": "intermediate",
+          "dependencies": ["chapter_3_orchestration_mindset"]
+        },
+        {
+          "chapter_number": 5,
+          "title": "Building the Foundation",
+          "build_component": "Overseer and Planner agents",
+          "learning_objective": "Create strategic coordination and planning agents",
+          "complexity_level": "intermediate-advanced",
+          "dependencies": ["chapter_4_architecture"]
+        },
+        {
+          "chapter_number": 6,
+          "title": "The Production Pipeline",
+          "build_component": "5 production agents (Writer, Researcher, Editor, QA, Publisher)",
+          "learning_objective": "Build complete content production pipeline - WORKING PROTOTYPE MILESTONE",
+          "complexity_level": "advanced",
+          "dependencies": ["chapter_5_foundation"]
+        },
+        {
+          "chapter_number": 7,
+          "title": "Quality Gates",
+          "build_component": "Enhanced QA and Publisher agents with quality thresholds",
+          "learning_objective": "Implement quality control and publishing decisions",
+          "complexity_level": "advanced",
+          "dependencies": ["chapter_6_production"]
+        },
+        {
+          "chapter_number": 8,
+          "title": "Memory and Learning",
+          "build_component": "Memory Manager agent",
+          "learning_objective": "Add persistence and learning across production runs",
+          "complexity_level": "advanced",
+          "dependencies": ["chapter_6_production"]
+        },
+        {
+          "chapter_number": 9,
+          "title": "Monitoring and Health",
+          "build_component": "Workflow Monitor agent",
+          "learning_objective": "Track system health and production metrics",
+          "complexity_level": "advanced",
+          "dependencies": ["chapter_6_production"]
+        },
+        {
+          "chapter_number": 10,
+          "title": "The Orchestrator",
+          "build_component": "Complete integrated system - FULL SYSTEM MILESTONE",
+          "learning_objective": "Integrate all agents into working book factory and run first production",
+          "complexity_level": "expert",
+          "dependencies": ["all_previous_chapters"]
+        },
+        {
+          "chapter_number": 11,
+          "title": "Production at Scale",
+          "build_component": "Real 8-10 chapter book production",
+          "learning_objective": "Use completed system to produce actual book",
+          "complexity_level": "expert",
+          "dependencies": ["chapter_10_complete_system"]
+        },
+        {
+          "chapter_number": 12,
+          "title": "Beyond Books",
+          "build_component": "Custom agent design and pattern extension",
+          "learning_objective": "Adapt agent factory patterns to other domains",
+          "complexity_level": "expert",
+          "dependencies": ["chapter_11_production_experience"]
+        }
+      ],
+      "max_cycles": 3,
+      "revision_policy": "Chapters scoring below quality thresholds must be revised. Maximum 3 revision cycles per chapter. If chapter cannot meet thresholds after 3 cycles, escalate to Overseer for contract adjustment or strategic intervention.",
+      "meta_recursive_requirements": {
+        "demonstrate_system": "This book should exemplify the Agent Book Factory system it teaches readers to build",
+        "production_transparency": "Acknowledge when appropriate that this book was produced by the system described",
+        "meta_moments": "Brief, purposeful meta-acknowledgments that illuminate rather than obscure - maximum 1-2 per chapter",
+        "integrity_check": "The book's structure, quality, and production process should validate the patterns taught"
+      },
+      "success_metrics": {
+        "reader_confidence": "90%+ feel capable of AI development",
+        "build_along_completion": "80%+ complete the progressive build",
+        "book_completion": "70%+ finish all 12 chapters",
+        "confidence_gain": "2x increase in AI development confidence",
+        "quality_compliance": "All chapters meet minimum 82% overall quality threshold",
+        "system_functionality": "Working prototype by chapter 6, complete system by chapter 10"
+      }
+    }
+  },
+  "next_agent": "planner",
+  "next_action": "Planner must create comprehensive project plan with: (1) Detailed chapter outline for all 12 chapters following exact titles and build components specified in contract, (2) Milestone definitions for Chapter 6 Working Prototype and Chapter 10 Complete System, (3) Build component dependency map showing how each chapter's practical work connects to and builds upon previous chapters, (4) Quality checkpoint strategy to ensure 82%+ overall threshold and individual dimension thresholds are met, (5) Meta-recursive integrity checkpoints to validate the book demonstrates the system it teaches, (6) Production workflow with agent handoffs from Overseer → Planner → Writer → Researcher → Editor → QA → Publisher for each chapter, (7) Risk mitigation specific timeline for the 6 identified risks, (8) Vibe coder pedagogical validation at each chapter to ensure no gatekeeping language and proper analogy-first teaching.",
+  "status": "complete"
+}

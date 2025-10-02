@@ -1,0 +1,31 @@
+{
+  "orchestrator_version": "1.0",
+  "workflow_id": "meta-book-production-001",
+  "book_title": "Agent Book Factory: A Vibe Coder's Guide to Building Autonomous AI Systems",
+  "started": "2025-10-02T12:15:00Z",
+  "current_phase": "initialization",
+  "current_cycle": 1,
+  "max_cycles": 3,
+  "current_chapter": null,
+  "chapters_complete": 0,
+  "chapters_in_progress": 0,
+  "chapters_pending": 12,
+  "total_chapters": 12,
+  "revision_loops": {},
+  "pipeline_position": {
+    "current_agent": "orchestrator",
+    "next_agent": "overseer"
+  },
+  "milestones": {
+    "overseer_complete": false,
+    "planner_complete": false,
+    "chapters_drafted": false,
+    "chapters_qa_approved": false,
+    "manuscript_compiled": false,
+    "manuscript_published": false
+  },
+  "status": "in_progress",
+  "last_checkpoint": null,
+  "errors": [],
+  "warnings": []
+}
