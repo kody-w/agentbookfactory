@@ -1,3 +1,7 @@
+<!-- retired-notice:start -->
+> **Archived.** No longer maintained; kept public for reference.
+<!-- retired-notice:end -->
+
 # Agent Book Factory
 
 An autonomous book production system built on Claude Code sub-agents with auditable JSON checkpoints between every handoff.
